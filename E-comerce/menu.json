@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "Margherita Pizza",
+    "category": "pizza",
+    "price": 249,
+    "image": "5.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Cheese Burst Pizza",
+    "category": "pizza",
+    "price": 299,
+    "image": "6.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Chicken Burger",
+    "category": "burger",
+    "price": 199,
+    "image": "7.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Veggie Burger",
+    "category": "burger",
+    "price": 179,
+    "image": "3.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Coca Cola",
+    "category": "drinks",
+    "price": 49,
+    "image": "88.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Chocolate Shake",
+    "category": "drinks",
+    "price": 99,
+    "image": "99.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Chocolate Lava Cake",
+    "category": "desserts",
+    "price": 129,
+    "image": "10.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Ice Cream Sundae",
+    "category": "desserts",
+    "price": 99,
+    "image": "111.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Veg Supreme Burger",
+    "category": "burger",
+    "price": 149,
+    "image": "151.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Sprite",
+    "category": "drinks",
+    "price": 50,
+    "image": "14.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Paneer Tikka Pizza",
+    "category": "pizza",
+    "price": 279,
+    "image": "13.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Black Forest Cake",
+    "category": "desserts",
+    "price": 110,
+    "image": "12.jpg"
+  }
+]

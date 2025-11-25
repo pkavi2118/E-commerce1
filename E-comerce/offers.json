@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "name": "Margherita Pizza",
+        "category": "pizza",
+        "price": 150,
+        "image": "5.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Cheese Burst Pizza",
+        "category": "pizza",
+        "price": 190,
+        "image": "6.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Chicken Burger",
+        "category": "burger",
+        "price": 120,
+        "image": "7.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Veggie Burger",
+        "category": "burger",
+        "price": 150,
+        "image": "3.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Coca Cola",
+        "category": "drinks",
+        "price": 30,
+        "image": "88.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Chocolate Shake",
+        "category": "drinks",
+        "price": 80,
+        "image": "99.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Chocolate Lava Cake",
+        "category": "desserts",
+        "price": 100,
+        "image": "10.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Ice Cream Sundae",
+        "category": "desserts",
+        "price": 88,
+        "image": "111.jpg"
+    }
+]

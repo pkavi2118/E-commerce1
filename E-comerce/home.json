@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Cheese Burst Pizza",
+    "price": 299,
+    "image": "1.jpg"
+  },
+  {
+    "name": "Crispy Chicken Burger",
+    "price": 199,
+    "image": "2.jpg"
+  },
+  {
+    "name": "Veggie Wrap",
+    "price": 149,
+    "image": "3.jpg"
+  },
+  {
+    "name": "French Fries",
+    "price": 99,
+    "image": "4.jpg"
+  }
+]

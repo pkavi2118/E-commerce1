@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Signup</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            padding-top: 90px;
+        }
+
+        .container-box {
+            width: 400px;
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            margin: auto;
+            box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #f22626;
+            border: none;
+            color: #fff;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #dd3b22;
+        }
+
+        .toggle {
+            margin-top: 10px;
+            text-align: center;
+            cursor: pointer;
+            color: blue;
+        }
+
+        .alert {
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            display: none;
+        }
+
+        .success {
+            background: #c8ffc8;
+            color: #004d00;
+        }
+
+        .error {
+            background: #ffc8c8;
+            color: #7a0000;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 🌐 Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-danger" href="#">🍔 QuickEats</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="offers.html">Offers</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html">
+                            Cart <i class="bi bi-cart"></i>
+                            <span id="cart-count" class="badge bg-danger">0</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container-box">
+
+        <h2 id="title">Login</h2>
+
+        <div id="alertBox" class="alert"></div>
+
+        <input type="text" id="fullName" placeholder="Full Name (Signup only)" style="display:none;">
+        <input type="email" id="email" placeholder="Email">
+        <textarea id="address" placeholder="Address (Signup only)" style="display:none;"></textarea>
+        <input type="password" id="password" placeholder="Password">
+
+        <button id="submitBtn">Login</button>
+
+        <div class="toggle" id="toggleForm">Create New Account?</div>
+
+    </div>
+    <footer class="bg-danger text-light text-center py-2 mt-5 mb-30">
+        <b><p class="mb-1">© 2025 QuickEats - All Rights Reserved</p>
+        <small>Fast delivery, fresh taste always!</small></b>
+    </footer>
+
+    <script src="login.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
